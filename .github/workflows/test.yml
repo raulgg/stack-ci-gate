@@ -1,4 +1,4 @@
-name: Quality
+name: Test
 
 on:
   pull_request:
