@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # Keeps the actions our workflows use up to date. They're pinned to commit
+  # SHAs, and Dependabot bumps the SHA and its version comment together.
+  # No npm entry: the action doesn't depend on any packages.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns:
+          - '*'
+    commit-message:
+      prefix: ci
