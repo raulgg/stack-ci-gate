@@ -1,0 +1,6 @@
+paths:
+  .github/workflows/test.yml:
+    ignore:
+      # `stacked` is the pull_request activity type that gh stack sends.
+      # actionlint's list of webhook types doesn't include it yet.
+      - 'invalid activity type "stacked" for "pull_request" Webhook event'
