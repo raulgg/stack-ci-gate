@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # Workflow `uses:` references. Pins are commit SHAs with a version comment;
+  # Dependabot updates both. The action itself has no npm dependencies.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns:
+          - '*'
+    commit-message:
+      prefix: ci
