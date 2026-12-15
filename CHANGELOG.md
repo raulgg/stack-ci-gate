@@ -4,7 +4,7 @@ User-facing changes to this action. The format is [Keep a Changelog](https://kee
 
 ## Unreleased
 
-## 1.2.0 - 2026-11-16
+## 1.2.0 - 2026-12-15
 
 ### Added
 
